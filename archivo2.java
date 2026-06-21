@@ -6,14 +6,14 @@ public class archivo2 {
         Scanner k = new Scanner();
 
         String nombre;
-        String apellidoP;
+        String apellidoPaterno;
         int edad;
         
         System.err.println("Llena los siguientes campos...");
         System.err.print ("Nombre:");
         nombre = k.nextLine();
         System.err.print ("Apellido_P:");
-        apellidoP = k.nextLine();
+        apellidoPaterno = k.nextLine();
         System.err.print ("Edad:");
         edad = k.nextInt();
         System.err.println("-------------------");
@@ -25,7 +25,7 @@ public class archivo2 {
         int edad = 21;*/
         System.err.println("ESTOS SON TUS DATOS:");
         System.err.println("Nombre:" + nombre);
-        System.err.println("Apellido_P:" + apellidoP);
+        System.err.println("Apellido_P:" + apellidoPaterno);
         System.err.println("Edad:" + edad);
 
     }
