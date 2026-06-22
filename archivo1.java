@@ -3,9 +3,10 @@ public class archivo1 {
         
         int x = 5;
         int y = 4;
+        int z = 8
         int resultado;
 
-        resultado = x + y;
+        resultado = (x + y) + z;
 
         System.out.println(resultado);
 
